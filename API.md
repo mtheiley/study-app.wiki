@@ -20,4 +20,4 @@
     * Quit Game
     * Resume Game ? (do we need this??)
     * Choose Option/Input
-    * Get Game Summary# API
+    * Get Game Summary
