@@ -11,10 +11,10 @@
     * Set Card Image: Inputs [CardImageID, Image]
     * AI Generated Card: Inputs [Type] Outputs [Text, ImageID, Title, Type, OptionID_1, OptionID_2, OptionID_3, OptionID_4]
 ## Option (Multiple Choice)
-   * Create Option: Inputs [Text, OptionImageID, Type]
+   * Create Option: Inputs [Text, OptionImageID, Type, IsCorrect]
    * Remove Option: Inputs [OptionID]
-   * View Option: Inputs [OptionID] Outputs [Text, OptionImageID, Type]
-   * Edit Option: Inputs [OptionID, Text, OptionImageID, Type]
+   * View Option: Inputs [OptionID] Outputs [Text, OptionImageID, Type, IsCorrect]
+   * Edit Option: Inputs [OptionID, Text, OptionImageID, Type, IsCorrect]
    * Set Option Image: Inputs [OptionImageID, Image]
    * Create Option Image: Inputs [Image]
    * Get Option Image: Inputs [OptionImageID]
@@ -28,8 +28,4 @@
     * Group Add Card: Inputs [GroupID, CardID]
     * Group Remove Card: Inputs [GroupID, CardID]
 ## Gameplay
-    * Start Game (creates new game)
-    * Quit Game
-    * Resume Game ? (do we need this??)
-    * Choose Option/Input
-    * Get Game Summary
+    * Store and retrieve game data TODO Later
