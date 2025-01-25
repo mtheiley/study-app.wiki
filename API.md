@@ -1,6 +1,6 @@
 # API
 ## Cards
-    * Create Card: Inputs [Group, Text, ImageID, Title, Type, LIST OptionIDs]
+    * Create Card: Inputs [GroupId, Text, ImageID, Title, Type, LIST OptionIDs]
     * Remove Card: Inputs [CardID]
     * View Card: Inputs [CardID] Output [Text, ImageID, Title
     * Edit Card: Inputs [CardID, GroupID, Text, ImageID, Title, Type, LIST OptionIDs]
