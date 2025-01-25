@@ -1,16 +1,16 @@
 # API
 ## Cards
-    * Create Card: Inputs [GroupId, Text, ImageID, Title, Type, LIST OptionIDs]
+    * Create Card: Inputs [GroupId, Text, ImageID, Title, Type, OptionID_1, OptionID_2, OptionID_3, OptionID_4]
     * Remove Card: Inputs [CardID]
-    * View Card: Inputs [CardID] Output [Text, ImageID, Title
-    * Edit Card: Inputs [CardID, GroupID, Text, ImageID, Title, Type, LIST OptionIDs]
-    * Set Card Group: [CardID, GroupId]
-    * Random Card: []
-    * Get Card Image
-    * Set Card Image
-    * AI Generated Card
+    * View Card: Inputs [CardID] Output [Text, ImageID, Title, Type, OptionID_1, OptionID_2, OptionID_3, OptionID_4]
+    * Edit Card: Inputs [CardID, GroupID, Text, ImageID, Title, Type, OptionID_1, OptionID_2, OptionID_3, OptionID_4]
+    * Set Card Group: Inputs [CardID, GroupId]
+    * Random Card: Inputs [] Outputs [CardId]
+    * Get Card Image Inputs [CardImageID] Outputs [Image]
+    * Set Card Image Inputs [CardImageID, Image]
+    * AI Generated Card Inputs [Type] Outputs [Text, ImageID, Title, Type, OptionID_1, OptionID_2, OptionID_3, OptionID_4]
 ## Option (Multiple Choice)
-   * Create Option
+   * Create Option 
    * Remove Option
    * View Option
    * Edit Option
