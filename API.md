@@ -1,6 +1,6 @@
 # API
 ## Cards
-    * Create Card
+    * Create Card 
     * Remove Card
     * View Card
     * Edit Card
