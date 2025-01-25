@@ -10,7 +10,7 @@
 * Get Card Image: Inputs [CardImageID] Outputs [Image]
 * Set Card Image: Inputs [CardImageID, Image]
 * AI Generated Card: Inputs [Type] Outputs [Text, ImageID, Title, Type, OptionID_1, OptionID_2, OptionID_3, OptionID_4]
-## Option (Multiple Choice)
+## ~~Option (Multiple Choice)~~ REMOVED - options will be text only
 * Create Option: Inputs [Text, OptionImageID, Type, IsCorrect]
 * Remove Option: Inputs [OptionID]
 * View Option: Inputs [OptionID] Outputs [Text, OptionImageID, Type, IsCorrect]
